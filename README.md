@@ -2,7 +2,7 @@
 
 Generador de personajes aleatorios: nombre, apellido, edad, altura, nacionalidad, signo, ocupación y color favorito, con retrato incluido.
 
-**Demo:** https://leandrocarlino.github.io/peopleGenerator/
+**Demo:** https://leandrocarlino.github.io/people-generator/
 
 Reescrito en **Angular 22** con standalone components y signals.
 
