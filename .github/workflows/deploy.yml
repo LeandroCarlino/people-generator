@@ -27,7 +27,7 @@ jobs:
 
       - run: npm ci
 
-      - run: npx ng build --base-href /peopleGenerator/
+      - run: npx ng build --base-href /people-generator/
 
       - name: Fallback de rutas para una SPA
         run: cp dist/people-gen/browser/index.html dist/people-gen/browser/404.html
